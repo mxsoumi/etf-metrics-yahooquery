@@ -1,0 +1,11 @@
+# One ticker per line. Yahoo Finance symbols.
+# US examples:
+SPY
+QQQ
+VTI
+SCHD
+# Canada examples (TSX tickers usually end in .TO on Yahoo):
+XIU.TO
+XIC.TO
+ZSP.TO
+VGRO.TO
